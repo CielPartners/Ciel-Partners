@@ -54,6 +54,7 @@
         <label for="contact-tel">電話番号</label><input type="tel" name="tel" id="contact-tel">
         <label>相談種別（複数選択可）</label>
         <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" name="type" value="tsunagaru"> <span>つながるクラウドの導入・活用相談</span></label>
             <label class="checkbox-item"><input type="checkbox" name="type" value="DX"> <span>DX・業務改善について</span></label>
             <label class="checkbox-item"><input type="checkbox" name="type" value="1on1"> <span>1on1・離職防止について</span></label>
             <label class="checkbox-item"><input type="checkbox" name="type" value="研修"> <span>研修・セミナー依頼</span></label>
@@ -77,11 +78,11 @@
     
     const inquiryParams = new URLSearchParams(window.location.search);
     const productInquiry = inquiryParams.get('topic') === 'tsunagaru';
-    const sources = new Map([['facebook','Facebook'], ['instagram','Instagram'], ['linkedin','LinkedIn'], ['x','X']]);
-    const inquirySource = sources.get(inquiryParams.get('utm_source'));
+    const sourceCode = inquiryParams.get('utm_source');
+    const inquirySource = ['facebook', 'instagram', 'linkedin', 'x'].includes(sourceCode) ? sourceCode : '';
     if (productInquiry) {
         document.getElementById('tc-intro').hidden = false;
-        document.querySelector('input[name="type"][value="DX"]').checked = true;
+        document.querySelector('input[name="type"][value="tsunagaru"]').checked = true;
         document.getElementById('contact-message').placeholder = '例：チャットの申し送りと紙の記録を併用しています。自施設向けの申し送りフォームを試作し、3か月以内に見直したいです。';
     }
 
@@ -94,12 +95,11 @@
         btn.innerText = "送信中...";
 
         const formData = new FormData(this);
-        if (productInquiry) {
-            const sourceLine = inquirySource ? '流入：' + inquirySource + '\n' : '';
-            formData.set('message', '【つながるクラウド導入相談】\n' + sourceLine + formData.get('message'));
-        }
         const params = new URLSearchParams();
         formData.forEach((value, key) => params.append(key, value));
+        if (productInquiry && inquirySource) {
+            params.set('source', inquirySource);
+        }
 
         fetch(GAS_URL, {
             method: 'POST',
