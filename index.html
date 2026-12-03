@@ -21,6 +21,15 @@
         .footer-kw { opacity: 0.5; margin-top: 20px; line-height: 1.5; }
     </style>
     <link rel="stylesheet" href="tsunagaru.css">
+    <style>
+        .tc .tc-hero-visual { margin: 0; min-width: 0; }
+        .tc .tc-hero-visual img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 10px 28px #12345314; }
+        .tc .tc-home-features { margin-top: 26px; }
+        .tc .tc-home-features ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+        @media (max-width: 800px) {
+            .tc .tc-home-features ol { grid-template-columns: 1fr; gap: 0; }
+        }
+    </style>
 </head>
 <body>
 <header>
@@ -45,15 +54,18 @@
    <p>お知らせ・申し送り・資料共有を土台に、食事や入浴などの記録も。AIを使って、自事業所に合う業務の仕組みを職員がつくれるよう、Ciel Partnersがお手伝いします。</p>
    <div class="tc-actions"><a class="tc-button" href="contact.html?topic=tsunagaru#contactForm">AIを使った業務づくりを相談する</a><a class="tc-button tc-secondary" href="tsunagaru.html">製品の詳しい内容を見る</a></div>
    <p class="tc-note">開発段階のため、提供時期や仕様は未定です。</p>
-  </div><figure class="tc-flow">
-    <h2>情報共有を土台に、できることを広げる</h2>
+  </div>
+  <figure class="tc-hero-visual">
+   <img src="tsunagaru-hero.webp" width="1200" height="800" fetchpriority="high" alt="介護・福祉の職員がタブレットで申し送りの内容を共有するイメージ">
+  </figure>
+ </section>
+ <section class="tc-flow tc-section tc-home-features" aria-labelledby="tc-home-features-title">
+    <h2 id="tc-home-features-title">情報共有を土台に、できることを広げる</h2>
     <ol>
       <li><span>1</span><div><strong>情報を届ける</strong><br>お知らせ・申し送り・資料共有</div></li>
       <li><span>2</span><div><strong>必要な記録をつくる</strong><br>食事・入浴・訪問など</div></li>
       <li><span>3</span><div><strong>シフトを作成する</strong> <small class="tc-badge">開発中</small></div></li>
     </ol>
-    <figcaption>利用イメージ（実際の画面ではありません）</figcaption>
-   </figure>
  </section>
  <section class="tc-section">
   <h2>AIで「自分たちでつくる」ための伴走支援</h2>
