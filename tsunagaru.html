@@ -26,6 +26,21 @@
     <meta property="og:description" content="介護・福祉事業所向け。お知らせ・申し送り・資料共有を土台に、AIを使って自事業所に合う記録や業務の仕組みをつくるお手伝いをします。シフト作成機能は開発中です。">
     <meta property="og:url" content="https://www.ciel-p.com/tsunagaru.html">
     <meta name="twitter:card" content="summary">
+    <style>
+      .tc .tc-dashboard { min-width: 0; margin: 0; padding: clamp(13px,2.1vw,20px); background: #fff; border: 1px solid #cedfe9; border-radius: 16px; box-shadow: 0 10px 24px #12345314; }
+      .tc .tc-dashboard h2 { font-size: clamp(1.04rem, 2.1vw, 1.38rem); margin: 0 0 .4em; }
+      .tc .tc-dashboard p.tc-dashboard-badge { display: inline-block; font-size: .78rem; font-weight: 750; color: #16476b; background: #e4f0fb; border-radius: 99px; padding: 2px 9px; margin-bottom: .65em; }
+      .tc .tc-dashboard-open { display: block; color: #00519b; font-size: .92rem; font-weight: 750; text-underline-offset: .22em; }
+      .tc .tc-dashboard-open img { display: block; width: 100%; height: auto; border: 1px solid #d3e3ee; border-radius: 9px; }
+      .tc .tc-dashboard-open span { display: inline-flex; align-items: center; min-height: 44px; }
+      .tc .tc-dashboard figcaption { font-size: .83rem; color: #3b566f; }
+      .tc .tc-product-flow { margin-top: clamp(20px,4vw,34px); }
+      @media (min-width: 801px) {
+        .tc .tc-hero.tc-product-hero { grid-template-columns: 1fr 1.22fr; }
+        .tc .tc-product-hero h1 { font-size: clamp(2rem, 3.15vw, 2.75rem); }
+        .tc .tc-product-flow ol { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
+      }
+    </style>
 </head>
 <body>
 <header>
@@ -44,13 +59,24 @@
 </header>
 
 <main class="tc">
- <section class="tc-hero">
+ <section class="tc-hero tc-product-hero">
   <div><p class="tc-eyebrow">介護・福祉の情報共有グループウェア <span class="tc-badge">開発中</span></p><h1>つながる<wbr>クラウド</h1>
    <p class="tc-subtitle">AIを使って、自分たちの現場に合う仕組みを。</p>
    <p>職員間の情報共有を整え、事業所ごとに異なる記録や運用にも対応する。そのために、グループウェアをベースにAIを活用し、事業所内で必要な仕組みをつくり、見直せるよう支援します。</p>
    <div class="tc-actions"><a class="tc-button" href="contact.html?topic=tsunagaru#contactForm">AIを使った業務づくりを相談する</a></div>
    <p class="tc-note">現在開発中です。以下は企画中の内容で、仕様や提供時期は確定していません。</p>
-  </div><figure class="tc-flow">
+  </div>
+  <figure class="tc-dashboard" aria-labelledby="dashboard-title">
+    <h2 id="dashboard-title">つながるクラウドのTOP画面</h2>
+    <p class="tc-dashboard-badge">試作版・デモデータ</p>
+    <a href="tsunagaru-dashboard-demo.png" class="tc-dashboard-open">
+      <img src="tsunagaru-dashboard-demo.png" width="2048" height="1148" fetchpriority="high" alt="試作版ダッシュボード。未確認のお知らせ・申し送り、本日の予定、記録登録の件数が並ぶ">
+      <span>画面イメージを拡大する</span>
+    </a>
+    <figcaption>開発中の静止画です。画面や機能は変更される場合があります。シフト作成は開発中です。</figcaption>
+  </figure>
+ </section>
+ <figure class="tc-flow tc-section tc-product-flow">
     <h2>情報共有を土台に、できることを広げる</h2>
     <ol>
       <li><span>1</span><div><strong>情報を届ける</strong><br>お知らせ・申し送り・資料共有</div></li>
@@ -58,8 +84,7 @@
       <li><span>3</span><div><strong>シフトを作成する</strong> <small class="tc-badge">開発中</small></div></li>
     </ol>
     <figcaption>利用イメージ（実際の画面ではありません）</figcaption>
-   </figure>
- </section>
+ </figure>
  <section class="tc-section" id="ai-support">
   <h2>AIを使って、職員が自分たちでつくれるように</h2>
   <p>Ciel Partnersが支援するのは、現場の要望を整理し、AIで試作して、職員が使いやすい形に直すことです。AIが出した案を、職員自身が確認して手直しできるように進めます。</p>
