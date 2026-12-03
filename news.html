@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>TOPICS | Ciel Partners</title>
     <style>
         body { font-family: sans-serif; margin: 0; line-height: 1.8; color: #333; }
@@ -39,11 +40,40 @@
         }
 
         footer { background: #1a1a1a; color: #fff; text-align: center; padding: 40px; }
+            *, *::before, *::after { box-sizing: border-box; }
+        body { overflow-wrap: anywhere; }
+        header a:focus-visible, main a:focus-visible { outline: 3px solid #8c4d09; outline-offset: 4px; }
+        .container > h1 { color: #005caf; border-bottom: 3px solid #005caf; padding-bottom: 10px; margin-bottom: 30px; font-size: clamp(1.55rem, 4vw, 2rem); }
+        .topic-feature { background: #f4f9fd; border: 1px solid #d5e5f2; border-top: 4px solid #005caf; border-radius: 16px; padding: clamp(17px, 4vw, 30px); margin: 0 0 20px; color: #163653; scroll-margin-top: 100px; }
+        .topic-feature-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 9px 12px; font-weight: 700; color: #00518e; font-size: .89rem; }
+        .topic-feature-meta span { background: #e1effa; border-radius: 99px; padding: 1px 10px; }
+        .topic-feature h2 { border: 0; padding: 0; margin: 10px 0 16px; color: #113653; font-size: clamp(1.25rem, 3.25vw, 1.85rem); line-height: 1.43; }
+        .topic-feature p { margin: 0 0 14px; }
+        .topic-preview { margin: 20px 0; }
+        .topic-preview img { display: block; width: 100%; height: auto; border: 1px solid #d5e5f2; border-radius: 9px; }
+        .topic-preview figcaption { margin-top: 6px; font-size: .83rem; color: #425c72; }
+        .topic-insight { padding: 12px 15px; background: #e9f5f0; border-left: 3px solid #438a73; border-radius: 7px; margin: 0 0 18px; }
+        .topic-insight h3 { font-size: 1rem; margin: 0 0 3px; }
+        .topic-insight ol { padding-left: 1.55em; margin: 0; }
+        .topic-action { display: inline-flex; flex-wrap: wrap; gap: 5px; align-items: center; justify-content: center; min-height: 46px; padding: 9px 15px; border-radius: 8px; background: #005caf; color: #fff; font-weight: 700; text-align: center; text-decoration: none; }
+        .topic-action:hover { background: #004884; }
+        .topic-feature .topic-related { margin: 16px 0 0; font-size: .92rem; }
+        .topic-related a { color: #004b87; text-underline-offset: .2em; }
+        @media (max-width: 700px) {
+            header { position: static; flex-wrap: wrap; gap: 4px 12px; padding-block: 10px; }
+            header nav { width: 100%; }
+            header nav ul { flex-wrap: wrap; gap: 2px 12px; }
+            header nav a { display: inline-flex; align-items: center; min-height: 38px; }
+            .page-header-img img { max-height: 126px; display: block; }
+            .container { margin-top: 25px; }
+            .topic-feature { scroll-margin-top: 14px; }
+            .topic-feature h2 br { display: none; }
+        }
     </style>
 </head>
 <body>
 <header>
-    <img src="Ciel-pロゴ透明.png" height="50">
+    <img src="Ciel-pロゴ透明.png" height="50" alt="Ciel Partners">
     <nav>
         <ul>
             <li><a href="index.html">HOME</a></li>
@@ -56,16 +86,41 @@
         </ul>
     </nav>
 </header>
-<div class="page-header-img"><img src="news.png" alt="TOPICS Main Image"></div>
+<div class="page-header-img"><img src="news.png" alt=""></div>
 <main class="container">
-    <h2>TOPICS</h2>
+    <h1>TOPICS</h1>
+    <article class="topic-feature" id="tsunagaru-dashboard" aria-labelledby="tsunagaru-news-title">
+        <div class="topic-feature-meta">
+            <time datetime="2026-12-03">2026.12.03</time>
+            <span>製品のお知らせ</span>
+        </div>
+        <h2 id="tsunagaru-news-title">訪問先の気づきを、次の担当者へ。<br>「つながるクラウド」試作画面を公開</h2>
+        <p>訪問後の報告が、電話やチャット、紙の記録に分かれていて、次の担当者が探し直す。そんな手間や申し送りの漏れを減らすため、訪問系事業所向けの「つながるクラウド」を開発しています。</p>
+        <p>お知らせ・申し送り・資料共有をまとめるグループウェアが土台です。掲載した試作画面では、未確認のお知らせや申し送り、本日の予定がひと目で分かる構成をご覧いただけます。自事業所に合う訪問報告・記録フォームを、職員自身がAIで試作し、見直すための支援もご案内しています。</p>
+        <figure class="topic-preview">
+            <img src="tsunagaru-dashboard-demo.png" width="2048" height="1148" alt="つながるクラウドの試作版ダッシュボード。未確認のお知らせ・申し送り、本日の予定、記録登録の件数が並ぶ">
+            <figcaption>試作版・デモデータ。製品とシフト作成機能は開発中で、仕様・提供時期は未定です。</figcaption>
+        </figure>
+        <div class="topic-insight">
+            <h3>今の申し送りを見直すなら、この3点から</h3>
+            <ol>
+                <li>いつ、何が変わったか</li>
+                <li>次の訪問で、誰が何をするか</li>
+                <li>判断に迷ったとき、誰に確認するか</li>
+            </ol>
+        </div>
+        <a class="topic-action" href="tsunagaru.html">試作画面と活用イメージを見る <span aria-hidden="true">→</span></a>
+        <p class="topic-related">今いる職員が働き続けられる職場づくりには、別サービスとして<a href="index.html#retention">1on1代行・定着支援</a>もご案内しています。</p>
+    </article>
+
  <div class="topic-item">
         <span class="date">2026.07.30</span>
         <strong>ヘルスケアDX通信ヘルスケアに名称を変えて公開しました</strong>
         <p>最新のヘルスケアDX通信を発行いたしました。以下の画像をクリックするとPDF詳細をご覧いただけます。</p>
         <a href="https://drive.google.com/file/d/1RAtZDJ4Ncbf68oycEzRqw0y0dlgA3prI/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="news-image-link">
-            <img src="DX通信2.png.png" alt="DX通信2.png">
+            <img src="DX通信2.png" alt="DX通信2.png">
         </a>
+    </div>
   
  <div class="topic-item">
         <span class="date">2026.05.10</span>
@@ -74,6 +129,7 @@
         <a href="https://drive.google.com/file/d/1nrxh63XScOxqmWvd9Dq_CCZ_DbKDVN5q/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="news-image-link">
             <img src="福祉DX通信.png" alt="福祉DX通信">
         </a>
+    </div>
 
     <div class="topic-item">
         <span class="date">2026.04.12</span>
