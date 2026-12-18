@@ -42,6 +42,14 @@ h1,h2,h3,p,figure{margin:0}a{color:var(--deep);text-underline-offset:.2em}a:focu
       .original-services { margin-top:26px; }
   }
   @media(max-width:425px) { .last .stories { margin-left:0;display:flex;justify-content:center; } }
+  .home-news { margin-top:clamp(26px,4vw,42px);border:1px solid var(--border);border-radius:12px;padding:clamp(16px,3vw,25px);background:#f7fbfe; }
+  .home-news h2 { font-size:clamp(1.18rem,2.5vw,1.55rem); }
+  .home-news ul { margin:8px 0 3px;padding:0;list-style:none; }
+  .home-news li { display:grid;grid-template-columns:7rem minmax(0,1fr);align-items:baseline;gap:.65rem;border-bottom:1px solid var(--border);padding:10px 0; }
+  .home-news time { color:var(--muted);font-size:.88rem;font-variant-numeric:tabular-nums; }
+  .home-news li a { font-weight:700; }
+  .home-news .text-link { min-height:44px; }
+  @media(max-width:560px) { .home-news li { grid-template-columns:minmax(0,1fr);gap:0; } }
   </style>
 </head>
 <body>
@@ -112,6 +120,15 @@ h1,h2,h3,p,figure{margin:0}a{color:var(--deep);text-underline-offset:.2em}a:focu
         </div>
       </article>
     </div>
+  </section>
+
+  <section class="wrap home-news" id="home-news" aria-labelledby="home-news-title">
+    <h2 id="home-news-title">お知らせ</h2>
+    <ul>
+      <li><time datetime="2026-12-18">2026.12.18</time><a href="news.html#fukushi-dx-oneonone">【福祉DX通信】1on1で出た「二度手間」を、一つ減らす</a></li>
+      <li><time datetime="2026-12-03">2026.12.03</time><a href="news.html#tsunagaru-dashboard">【つながるクラウド】試作画面を公開</a></li>
+    </ul>
+    <a class="text-link" href="news.html">お知らせ一覧を見る <span aria-hidden="true">→</span></a>
   </section>
 
   <section class="wrap example" aria-labelledby="example-title">
