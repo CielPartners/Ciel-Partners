@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>介護・障害福祉のグループウェアと介護施設の職員定着支援 | Ciel Partners</title>
-  <meta name="description" content="訪問・施設・多拠点の情報共有を支えるグループウェア「つながるクラウド」（開発中）と、介護施設向けの1on1代行・職員定着支援をご案内します。">
+  <title>介護・障害福祉のグループウェア「つながるクラウド」・職員定着支援 | Ciel Partners</title>
+  <meta name="description" content="訪問介護・介護施設・障害福祉・有料老人ホーム・多拠点向けの情報共有グループウェア「つながるクラウド」（開発中）。申し送りや職員向けのお知らせの試作画面と、施設向け1on1代行・職員定着支援を紹介します。">
   <link rel="canonical" href="https://www.ciel-p.com/">
   <link rel="icon" href="Ciel-pロゴ透明.png" type="image/png">
   <style>
@@ -87,90 +87,86 @@ h1,h2,h3,p,figure{margin:0}a{color:var(--deep);text-underline-offset:.2em}a:focu
   .example,.last{background:#f5f7f9}.pillar-green .pillar-label{color:var(--deep)}
   @media(max-width:760px){.site-logo{font-size:.96rem}.site-bar{gap:2px 10px}.site-bar nav a{font-size:.76rem}.launch-hero{padding-block:31px}.launch-grid{gap:22px}}
   @media(max-width:410px){.launch-links .button{padding-inline:10px;font-size:.82rem}.launch-proof strong{font-size:1.62rem}.launch-proof strong+strong{padding-inline-start:10px}.launch-proof div{gap:2px 10px}}
+  .focus-top{--paper:#f4f7fa;--accent:#0067b6;--ink2:#151b22;--copy2:#454f5b}
+  .focus-top p{color:var(--copy2)}.focus-top h1,.focus-top h2,.focus-top h3{color:var(--ink2)}
+  .focus-intro{text-align:center;padding:clamp(38px,7vw,86px) 0 clamp(30px,5vw,65px)}
+  .focus-intro .focus-kicker,.focus-label{color:#00518f;font-weight:800;font-size:.89rem;letter-spacing:.025em}
+  .focus-intro h1{margin:.3em 0 .36em;letter-spacing:-.05em;font-size:clamp(1.95rem,6vw,4.75rem);line-height:1.19}
+  .focus-intro h1 span{display:block}.focus-lead{font-size:clamp(1rem,2vw,1.28rem);line-height:1.6}
+  .focus-button{background:var(--accent);color:#fff;border-radius:999px;min-height:46px;padding-inline:25px}
+  .focus-intro .focus-button,.focus-contact .focus-button{margin-top:21px}
+  .focus-panel{background:#f1f6fb;border-radius:clamp(17px,3vw,35px);padding:clamp(20px,5vw,54px);max-width:880px}
+  .focus-panel h2,.focus-services h2,.focus-proof h2{font-size:clamp(1.44rem,3.5vw,2.5rem);text-wrap:initial}
+  .focus-panel p{margin:.4em 0 .9em}.focus-panel figure{max-width:680px;margin-inline:auto}
+  .focus-zoom{display:block;position:relative;aspect-ratio:2.05;overflow:hidden;background:#fff;border-radius:13px;border:1px solid #d4e0eb;box-shadow:0 12px 24px #1b36501c}
+  .focus-zoom img{position:absolute;display:block;width:225%;height:auto;max-width:none;transform:translate(-16.1%,-43%);transform-origin:top left}
+  .focus-panel figcaption{text-align:center;color:#4a5665;font-size:.84rem;margin-top:10px}
+  .focus-audience{text-align:center;padding-block:clamp(22px,4vw,45px);font-size:clamp(.96rem,2.3vw,1.28rem);font-weight:740}
+  .focus-services{border-top:1px solid var(--border);padding-top:24px}.focus-services h2{margin-bottom:18px}
+  .focus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+  .focus-card{padding:clamp(17px,3.3vw,33px);border-radius:18px;background:#f1f6fa}
+  .focus-card+.focus-card{background:#f5f6f7}.focus-card h3{font-size:clamp(1.34rem,3vw,1.97rem);line-height:1.34;margin:6px 0 8px}
+  .focus-card .focus-label{color:#00518f}.focus-card .text-link{margin-top:8px;display:flex}
+  .focus-top .home-news{margin-top:clamp(30px,5vw,52px);border:0;background:#fff;padding:0}
+  .focus-top .home-news ul{border-top:1px solid var(--border)}.focus-top .home-news li a{color:var(--ink2)}
+  .focus-proof{border-top:1px solid var(--border);margin-top:26px;padding-top:24px}
+  .focus-proof .focus-numbers{display:flex;gap:12px;flex-wrap:wrap;align-items:baseline;font-size:clamp(1.85rem,5vw,3.08rem);font-weight:850;line-height:1.25;letter-spacing:-.034em;color:var(--ink2);margin:.35em 0 .22em}
+  .focus-numbers span+span{border-inline-start:1px solid #b8c3ce;padding-inline-start:12px}
+  .focus-proof .focus-note{font-size:.83rem}.focus-proof figure{margin:16px 0 0;max-width:620px}.focus-proof figure img{display:block;border-radius:12px}
+  .focus-contact{text-align:center;background:var(--paper);padding:clamp(25px,5vw,52px);border-radius:22px;margin-block:clamp(32px,6vw,65px)}
+  .focus-contact h2{margin-bottom:8px}.focus-footer{background:#f4f6f8;color:#192a3b;text-align:left}.focus-footer div{color:#455e73}
+  .focus-footer nav{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0}.focus-footer a{color:#00518f}.site-logo span{margin-left:0}
+  @media(max-width:700px){.focus-grid{grid-template-columns:1fr}.focus-top .wrap{width:calc(100% - 36px)}.focus-numbers span+span{padding-inline-start:9px}.focus-top .home-news li{grid-template-columns:minmax(0,1fr);gap:0}}
   </style>
 </head>
 <body>
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header">
   <div class="site-bar">
-    <a class="site-logo" href="index.html"><img src="Ciel-pロゴ透明.png" width="56" height="50" alt="Ciel Partners ホーム"></a>
+    <a class="site-logo" href="index.html"><img src="Ciel-pロゴ透明.png" width="56" height="50" alt=""><span>Ciel Partners</span></a>
     <nav aria-label="サイトナビゲーション">
       <ul><li><a href="index.html" aria-current="page">ホーム</a></li><li><a href="about.html">会社概要</a></li><li><a href="service.html">サービス</a></li><li><a href="news.html">お知らせ</a></li><li><a href="faq.html">よくある質問</a></li><li><a href="contact.html">お問い合わせ</a></li><li><a href="policy.html">個人情報保護</a></li></ul>
     </nav>
   </div>
 </header>
 
-<main id="main">
-  <section class="launch-hero" aria-labelledby="home-title">
-    <div class="wrap launch-grid">
-      <div class="launch-copy">
-        <p class="launch-kicker">介護・障害福祉の現場へ</p>
-        <h1 id="home-title"><span>グループウェアを</span><span>身近なツールに。</span></h1>
-        <p class="launch-lead">申し送り・お知らせ・資料共有を、ひとつに。<br>訪問事業所、介護施設、障害福祉事業所、有料老人ホーム、多拠点の職員向け。</p>
-        <div class="launch-links">
-          <a class="button launch-main" href="#sharing">つながるクラウド <span aria-hidden="true">→</span></a>
-          <a class="button launch-alt" href="#retention">1on1代行・定着支援 <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-      <aside class="launch-proof" aria-label="代表の現場支援実績">
-        <p>代表の現場支援実績</p><div><strong>25年</strong><strong>300施設以上</strong></div>
-        <small>※つながるクラウドの導入実績ではありません。</small>
-      </aside>
-      <figure class="launch-demo">
-        <a href="tsunagaru.html#dashboard-title" aria-label="つながるクラウドの試作画面を詳しく見る">
-          <img src="tsunagaru-dashboard-demo.png" width="2048" height="1148" alt="未確認のお知らせ・申し送りと本日の予定が並ぶ試作版ダッシュボード" decoding="async">
-        </a>
-        <figcaption>つながるクラウド（開発中）の試作画面・デモデータ</figcaption>
-      </figure>
-    </div>
+<main id="main" class="focus-top">
+  <section class="wrap focus-intro" aria-labelledby="home-title">
+    <p class="focus-kicker">つながるクラウド · 開発中</p>
+    <h1 id="home-title"><span>グループウェアを</span><span>身近なツールに。</span></h1>
+    <p class="focus-lead">申し送りも、お知らせも。<br>必要な職員に、ひとつの場所から。</p>
+    <a class="button focus-button" href="tsunagaru.html#dashboard-title">試作画面を見る</a>
   </section>
 
-  <section class="wrap pillars original-services" aria-labelledby="services-title">
-    <div class="section-intro">
-      <p class="eyebrow">Ciel Partnersの2つの支援</p>
-      <h2 id="services-title">現場を支える、2つのサービス</h2>
-      <p>情報共有は「つながるクラウド」。職員の定着には「1on1代行・定着支援」。</p>
-    </div>
-    <div class="pillar-grid">
-      <article id="sharing" class="pillar pillar-blue" aria-labelledby="sharing-title">
-        <div class="pillar-label"><span class="index">01</span><span>訪問・施設・多拠点の管理者の方へ</span></div>
-        <p class="product">つながるクラウド <span class="badge">開発中</span></p>
-        <figure class="pillar-visual">
-          <img src="ciel-visit-handover.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="訪問を終えた職員がスマートフォンで報告し、事業所の担当者が確認する場面">
-          <figcaption>訪問後の情報共有イメージ</figcaption>
-        </figure>
-        <h3 id="sharing-title">申し送りの漏れと、<wbr>探す手間を減らす。</h3>
-        <p>訪問先での気づきや、施設・拠点からのお知らせ、資料をまとめる職員向けグループウェアです。介護・障害福祉の現場で、必要な情報を探し直す手間を減らすことを目指しています。</p>
-        <ul class="benefits">
-          <li><strong>知らせる・引き継ぐ</strong>申し送り・お知らせ・手順書を、勤務や拠点が違う職員にも共有。</li>
-          <li><strong>確認状況を把握する</strong>誰が確認したかが分かる運用で、伝えっぱなしを防ぐ。</li>
-          <li><strong>自事業所に合う記録をつくる</strong>訪問報告や連絡事項の入力フォームを、AIで職員自身が試作・見直しできるよう支援。</li>
-        </ul>
-        <p class="notice">アプリは開発中です。シフト作成も開発中で、仕様・提供時期は未定です。</p>
-        <div class="actions pillar-actions">
-          <a class="button primary" href="tsunagaru.html">製品と活用イメージを見る</a>
-          <a class="text-link" href="contact.html?topic=tsunagaru#contactForm">情報共有・職員向けイントラについて相談する <span aria-hidden="true">→</span></a>
-        </div>
+  <section class="wrap focus-panel" aria-labelledby="example-title">
+    <h2 id="example-title">共有したら、確認まで。</h2>
+    <p>勤務が違っても、未確認のお知らせが分かる。</p>
+    <figure>
+      <a class="focus-zoom" href="tsunagaru.html#dashboard-title" aria-label="つながるクラウドの試作画面全体を見る">
+        <img src="tsunagaru-dashboard-demo.png" width="2048" height="1148" alt="未確認のお知らせ・申し送りの件数と掲示板を表示する試作画面" decoding="async">
+      </a>
+      <figcaption>試作画面の一部・デモデータ</figcaption>
+    </figure>
+  </section>
+
+  <p class="wrap focus-audience">訪問の申し送りにも、<br>施設・多拠点の職員向けイントラにも。</p>
+
+  <section class="wrap focus-services" aria-labelledby="services-title">
+    <h2 id="services-title">現場を支える、2つのサービス</h2>
+    <div class="focus-grid">
+      <article class="focus-card" id="sharing" aria-labelledby="sharing-title">
+        <p class="focus-label">01 ／ 職員の情報共有</p>
+        <h3 id="sharing-title">つながるクラウド</h3>
+        <p>訪問介護、介護施設、障害福祉、有料老人ホーム、多拠点の申し送りやお知らせに。</p>
+        <a class="text-link" href="tsunagaru.html">試作画面と活用イメージを見る <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="contact.html?topic=tsunagaru#contactForm">情報共有について相談する <span aria-hidden="true">→</span></a>
       </article>
-      <article id="retention" class="pillar pillar-green" aria-labelledby="retention-title">
-        <div class="pillar-label"><span class="index">02</span><span>介護施設の施設長・管理者の方へ</span></div>
-        <p class="product">1on1代行・職員定着コンサル</p>
-        <figure class="pillar-visual">
-          <img src="ciel-facility-oneonone.jpg" loading="lazy" decoding="async" width="1200" height="800" alt="介護施設の職員が外部の聞き手と一対一で話している場面">
-          <figcaption>施設での面談イメージ</figcaption>
-        </figure>
-        <h3 id="retention-title">辞めたいと言われる前に、<wbr>働きづらさを聞く。</h3>
-        <p>今いる職員が働き続けられるよう、<strong>Ciel Partnersが職員との個別面談（1on1）を代行</strong>します。管理者が面談の時間を取りにくいときや、職員が職場の中では話しづらいことがあるときに、外部の聞き手として関わります。</p>
-        <ul class="benefits">
-          <li><strong>聞く</strong>日々の業務負担、相談のしづらさ、働き方で気になることを伺う。</li>
-          <li><strong>整理する</strong>共有範囲を事前に決め、面談で見えた職場の課題を整理する。</li>
-          <li><strong>次の一手を決める</strong>管理者と、現場で試せる改善策を一緒に考える。</li>
-        </ul>
-        <p class="notice">面談だけで終わらせず、まず何を変えるかまで整理する小さなコンサルティングです。</p>
-        <div class="actions pillar-actions">
-          <a class="button green" href="service.html">1on1代行の内容を見る</a>
-          <a class="text-link" href="contact.html#contactForm">職員定着・1on1について相談する <span aria-hidden="true">→</span></a>
-        </div>
+      <article class="focus-card" id="retention" aria-labelledby="retention-title">
+        <p class="focus-label">02 ／ 施設の職員定着</p>
+        <h3 id="retention-title">1on1代行・職員定着支援</h3>
+        <p>職員の話を聞き、施設で試せる改善策を一緒に考えます。</p>
+        <a class="text-link" href="service.html">1on1代行の内容を見る <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="contact.html#contactForm">職員定着について相談する <span aria-hidden="true">→</span></a>
       </article>
     </div>
   </section>
@@ -184,36 +180,19 @@ h1,h2,h3,p,figure{margin:0}a{color:var(--deep);text-underline-offset:.2em}a:focu
     <a class="text-link" href="news.html">お知らせ一覧を見る <span aria-hidden="true">→</span></a>
   </section>
 
-  <section class="wrap example" aria-labelledby="example-title">
-    <div>
-      <p class="eyebrow">訪問介護での活用イメージ</p>
-      <h2 id="example-title">次の訪問前に、<wbr>必要な情報が見つかる。</h2>
-      <p>同じ事業所でも、担当者の勤務時間や訪問先は別々。だからこそ、報告の置き場所と、次にすることを揃えます。</p>
-    </div>
-    <ol class="steps">
-      <li><strong>訪問を終えた職員が報告</strong><span>「日用品の予備が見つからなかった」</span></li>
-      <li><strong>事業所の担当者が引き継ぐ</strong><span>「次回の訪問で、予備の置き場所を確認」</span></li>
-      <li><strong>次の担当者が訪問前に確認</strong><span>これまでの経緯と、今回することを把握。</span></li>
-    </ol>
-    <p class="example-note">架空のケースです。実際の製品画面や導入実績を示すものではありません。</p>
+  <section class="wrap focus-proof" aria-labelledby="credibility-title">
+    <h2 id="credibility-title">現場支援の実績</h2>
+    <p class="focus-numbers"><span>25年</span><span>300施設以上</span></p>
+    <p class="focus-note">代表のこれまでの実績です。つながるクラウドの導入件数ではありません。</p>
+    <figure class="original-hero"><img src="ciel-support-hero.png" width="2048" height="1143" loading="lazy" decoding="async" alt="Ciel Partners。25年・300施設以上の医療・介護施設へのDX導入と運用定着支援実績。現場の想いを、仕組みでカタチにする。"></figure>
   </section>
 
-  <section class="wrap credibility" aria-labelledby="credibility-title">
-    <h2 id="credibility-title">これまでの現場支援実績</h2>
-    <figure class="original-hero">
-      <img src="ciel-support-hero.png" width="2048" height="1143" loading="lazy" decoding="async" alt="Ciel Partners。25年・300施設以上の医療・介護施設へのDX導入と運用定着支援実績。現場の想いを、仕組みでカタチにする。">
-      <figcaption>※代表のこれまでの実績です。つながるクラウドの導入実績ではありません。</figcaption>
-    </figure>
-  </section>
-
-  <section class="wrap last" aria-labelledby="last-title">
-    <p class="eyebrow">ご相談</p>
-    <h2 id="last-title">今、いちばん困っていることから。</h2>
-    <p>訪問・施設・多拠点の情報共有と、施設の職員定着・面談。どちらのご相談も、今のやり方から伺います。</p>
-    <a class="button primary" href="contact.html#contactForm">お問い合わせフォームへ</a>
-    <a class="stories" href="news.html">お知らせ・支援事例を見る</a>
+  <section class="wrap focus-contact" aria-labelledby="last-title">
+    <h2 id="last-title">まずは、今のやり方から。</h2>
+    <p>情報共有や職員定着のお悩みをお聞かせください。</p>
+    <a class="button focus-button" href="contact.html#contactForm">お問い合わせ</a>
   </section>
 </main>
-<footer class="site-footer"><p>&copy; 2026 Ciel Partners All Rights Reserved.</p><div>介護・障害福祉の情報共有と、施設の1on1代行・職員定着支援</div></footer>
+<footer class="site-footer focus-footer"><div class="wrap"><p><strong>Ciel Partners</strong></p><nav aria-label="フッター"><a href="about.html">会社概要</a><a href="news.html">お知らせ</a><a href="policy.html">個人情報保護方針</a></nav><small>&copy; 2026 Ciel Partners All Rights Reserved.</small></div></footer>
 </body>
 </html>
