@@ -78,6 +78,9 @@
     
     const inquiryParams = new URLSearchParams(window.location.search);
     const productInquiry = inquiryParams.get('topic') === 'tsunagaru';
+    if (inquiryParams.get('topic') === '1on1') {
+        document.querySelector('input[name="type"][value="1on1"]').checked = true;
+    }
     const sourceCode = inquiryParams.get('utm_source');
     const inquirySource = ['facebook', 'instagram', 'linkedin', 'x'].includes(sourceCode) ? sourceCode : '';
     if (productInquiry) {
