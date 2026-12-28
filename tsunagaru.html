@@ -41,6 +41,7 @@
         .tc .tc-product-flow ol { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
       }
     </style>
+  <script defer src="marketing-source.js"></script>
   <script defer src="access-analytics.js"></script>
 </head>
 <body>
@@ -122,15 +123,6 @@
     <p>&copy; 2026 Ciel Partners All Rights Reserved.</p>
     <div class="footer-kw">福祉業務改善・DXコンサルティング・医療業務改善・DXコンサルティング・人手不足・離職防止・1on1導入支援・実施代行</div>
 </footer>
-<script>
-    const source = new URLSearchParams(window.location.search).get('utm_source');
-    if (['facebook', 'instagram', 'linkedin', 'x'].includes(source)) {
-        for (const link of document.querySelectorAll('a[href^="contact.html?topic=tsunagaru"]')) {
-            const destination = new URL(link.href);
-            destination.searchParams.set('utm_source', source);
-            link.href = destination.href;
-        }
-    }
-</script>
+
 </body>
 </html>
