@@ -2,16 +2,13 @@
   'use strict';
   const key = 'ciel.analytics.v1';
   const id = 'G-V0DGBS5T9J';
-  const allowed = new Set(['/', '/index.html', '/tsunagaru.html']);
+  const allowed = new Set(['/', '/index.html', '/retention.html', '/service.html', '/news.html', '/tsunagaru.html']);
   function read() { try { return localStorage.getItem(key); } catch { return null; } }
   function write(value) { try { localStorage.setItem(key, value); } catch {} }
   function start() {
     if (!allowed.has(location.pathname) || window['ga-disable-' + id] === true || window.gtag) return;
     const page = new URL(location.pathname, location.origin);
-    const p = new URLSearchParams(location.search);
-    if (p.get('utm_source') === 'youtube' && p.get('utm_medium') === 'organic_social' && p.get('utm_campaign') === 'tsunagaru') {
-      for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) page.searchParams.set(k, p.get(k));
-    }
+    for (const [k,v] of Object.entries(window.cielMarketing || {})) page.searchParams.set(k,v);
     let ref = '';
     try {
       const u = new URL(document.referrer);
@@ -24,6 +21,17 @@
     gtag('js', new Date());
     gtag('config', id, {allow_google_signals:false,allow_ad_personalization_signals:false,send_page_view:false,page_location:page.href,page_referrer:ref});
     gtag('event', 'page_view', {page_location:page.href,page_referrer:ref});
+    document.addEventListener('click', (event) => {
+      if (window['ga-disable-' + id] || read() !== 'yes') return;
+      const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      if (!link) return;
+      try {
+        const target = new URL(link.href, location.href);
+        if (target.origin !== location.origin || target.pathname !== '/contact.html') return;
+        const topic = target.searchParams.get('topic');
+        gtag('event','consultation_cta_click',{consultation_topic:['1on1','tsunagaru'].includes(topic) ? topic : 'general'});
+      } catch {}
+    });
     const tag = document.createElement('script');
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
